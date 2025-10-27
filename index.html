@@ -1,0 +1,78 @@
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rekisteröitymislomake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    </header>
+    <section>
+        <h1>Rekisteröitymislomake</h1>
+    </section>
+    <section>
+        <form id="lisays" name="lisays">
+            <div class="grid">
+                <label id="kayttajalabel" class="kt" for="Kayttaja">Käyttäjä ID:</label>
+                    <p class="testi" id="kayttajaong" style="top:210px;"></p>
+                    <input type="text" id="Kayttaja" name="Kayttaja">
+                
+                <label id="salasanalabel" class="kt" for="Salasana">Salasana:</label>
+                    <p class="testi" id="salasanaong"></p>
+                    <input type="password" id="Salasana" name="Salasana">
+
+                <label id="nimilabel" class="kt" for="Nimi">Nimi:</label>
+                    <p class="testi" id="nimiong" style="top:310px;"></p>
+                    <input type="text" id="Nimi" name="Nimi">
+
+                <label id="osoitelabel" class="kt" for="Osoite">Osoite:</label>
+                    <p class="testi" id="osoiteong" style="top:360px;"></p>
+                    <input type="text" id="Osoite" name="Osoite">
+
+                <label id="maalabel" class="kt" for="Valinta">Maa:</label>
+                    <p class="testi" id="maaong" style="top:410px;"></p>
+                    <select name="Valitse maa" id="Valinta">
+                            <option value="none">(Valitse Maa)</option>
+                            <option value="suomi">Suomi</option>
+                            <option value="muu">Muu</option>
+                    </select>
+                
+                <label id="postlabel" class="kt" for="Postinumero">Postinumero:</label>
+                    <p class="testi" id="postnrong" style="top:460px;"></p>
+                    <input type="text" id="Postinumero" name="Postinumero">
+
+                <label id="sahkopostilabel" class="kt" for="sahkpost">Sähköposti:</label>
+                    <p class="testi" id="emailong" style="top:505px;"></p>
+                    <input type="text" id="sahkpost" name="Sahkoposti">
+
+                <label id="sukupuolilabel" class="kt" for="Mies">Sukupuoli:</label>
+                <p class="testi" id="sukuong" style="top:555px;"></p>
+                <div>
+                <input type="radio" id="Mies" name="sukupuoli" value="mies">
+                    <label for="Mies" >Mies</label>
+                    <input type="radio" id="Nainen" name="sukupuoli" value="nainen">
+                    <label for="Nainen">Nainen</label>
+                </div>
+                
+                <label id="kielilabel" class="kt" for="Suomi">Kieli:</label>
+                <p class="testi" id="kieliong" style="top:605px;"></p>
+                <div>
+                    <input type="checkbox" id="Suomi" name="Suomi" value="suomi">
+                <label for="Suomi">Suomi</label>
+                    <input type="checkbox" id="Muu" name="Muu" value="muukieli">
+                        <label for="Muu">Muu</label>
+                </div>    
+                
+                    <label for="Lisatietoa">Lisätietoa:</label>
+                    <textarea id="Lisatietoa" name="message" rows="15" cols="50"> 
+                </textarea>
+            </div>
+            <input type="submit" value="Lähetä" style="width:100px;height:80px;font-size:1em;">
+        </form>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>     
